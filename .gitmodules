@@ -5,6 +5,3 @@
 [submodule "surveycore"]
 	path = surveycore
 	url = https://github.com/jdenn0514/surveycore
-[submodule "surveytidy"]
-	path = surveytidy
-	url = https://github.com/jdenn0514/surveytidy
